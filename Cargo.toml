@@ -1,0 +1,8 @@
+[package]
+name = "eman"
+version = "0.1.0"
+edition = "2024"
+description = "A CLI tool for managing .env files"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
